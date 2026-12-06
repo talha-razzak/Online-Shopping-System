@@ -6,4 +6,4 @@ Ab aa hi gaye ho, toh dekh hi lo! 😂
 
 🚀 https://talha-razzak.github.io/Online-Shopping-System/
 
-*Made with ☕, code aur thodi si mehnat.*
+Made with HTML, CSS, JavaScript, bugs, and unlimited Ctrl + Z aur thodi si mehnat.
