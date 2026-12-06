@@ -1,0 +1,154 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Online Shopping System</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav>
+        <h2>SHOP<span>ZONE</span></h2>
+
+        <div class="links">
+            <a href="#">Home</a>
+            <a href="#products">Products</a>
+            <a href="#categories">Categories</a>
+            <a href="#">Contact</a>
+        </div>
+
+        <div class="cart">
+            🛒 Cart <span id="cart-count">0</span>
+        </div>
+    </nav>
+
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+
+        <div class="hero-text">
+            <p class="small-title">WELCOME TO SHOPZONE</p>
+
+            <h1>Upgrade Your<br>
+                <span>Shopping Experience</span>
+            </h1>
+
+            <p>
+                Discover amazing products at amazing prices.
+                Shop your favourite products today.
+            </p>
+
+            <a href="#products" class="shop-btn">SHOP NOW</a>
+        </div>
+
+    </section>
+
+
+    <!-- CATEGORIES -->
+    <section id="categories">
+
+        <h2>Shop By Category</h2>
+
+        <div class="category-container">
+
+            <div class="category">
+                <h3>Electronics</h3>
+                <p>Latest gadgets and devices</p>
+            </div>
+
+            <div class="category">
+                <h3>Clothing</h3>
+                <p>Fashion for everyone</p>
+            </div>
+
+            <div class="category">
+                <h3>Footwear</h3>
+                <p>Step into style</p>
+            </div>
+
+            <div class="category">
+                <h3>Accessories</h3>
+                <p>Complete your look</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- PRODUCTS -->
+    <section id="products">
+
+        <h2>Featured Products</h2>
+
+        <div class="product-container">
+
+            <div class="product">
+                <div class="product-image">💻</div>
+                <h3>Laptop</h3>
+                <p>HP</p>
+                <h3>₹55,000</h3>
+                <button onclick="addToCart('Laptop', 55000)">
+                    Add to Cart
+                </button>
+            </div>
+
+            <div class="product">
+                <div class="product-image">📱</div>
+                <h3>Smartphone</h3>
+                <p>Samsung</p>
+                <h3>₹25,000</h3>
+                <button onclick="addToCart('Smartphone', 25000)">
+                    Add to Cart
+                </button>
+            </div>
+
+            <div class="product">
+                <div class="product-image">👕</div>
+                <h3>T-Shirt</h3>
+                <p>Nike</p>
+                <h3>₹799</h3>
+                <button onclick="addToCart('T-Shirt', 799)">
+                    Add to Cart
+                </button>
+            </div>
+
+            <div class="product">
+                <div class="product-image">👟</div>
+                <h3>Shoes</h3>
+                <p>Puma</p>
+                <h3>₹1,999</h3>
+                <button onclick="addToCart('Shoes', 1999)">
+                    Add to Cart
+                </button>
+            </div>
+
+            <div class="product">
+                <div class="product-image">🎧</div>
+                <h3>Headphones</h3>
+                <p>Boat</p>
+                <h3>₹1,499</h3>
+                <button onclick="addToCart('Headphones', 1499)">
+                    Add to Cart
+                </button>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+        <h2>SHOP<span>ZONE</span></h2>
+        <p>Your one-stop destination for online shopping.</p>
+        <p>© 2026 SHOPZONE. All Rights Reserved.</p>
+    </footer>
+
+
+    <script src="/static/script.js"></script>
+
+</body>
+</html>
