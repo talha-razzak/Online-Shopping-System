@@ -1,4 +1,9 @@
+<<<<<<< HEAD
 node_modules
 dist
+=======
+node_modules/
+dist/
+>>>>>>> origin/main
 .env
 .DS_Store
